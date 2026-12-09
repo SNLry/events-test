@@ -33,6 +33,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "leiri",
+    "municipalityId": 12,
+    "municipalityNameFi": "Espoo",
+    "municipalityNameSe": "Esbo",
     "eventInstructors": []
   },
   {
@@ -62,6 +65,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK",
+    "municipalityId": 217,
+    "municipalityNameFi": "Porvoo",
+    "municipalityNameSe": "Borgå",
     "eventInstructors": []
   },
   {
@@ -90,6 +96,9 @@
     "productDiscounts": [],
     "tags": [],
     "purpose": "SPORTS",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -118,6 +127,9 @@
     "productDiscounts": [],
     "tags": [],
     "purpose": "SPORTS",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -146,6 +158,9 @@
     "productDiscounts": [],
     "tags": [],
     "purpose": "SPORTS",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -183,6 +198,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "Tuomarikoulutus",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -213,6 +231,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiripäivä",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -243,6 +264,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiripäivä",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -269,6 +293,9 @@
     "productDiscounts": [],
     "tags": [],
     "purpose": "EDUCATION",
+    "municipalityId": 281,
+    "municipalityNameFi": "Tuusula",
+    "municipalityNameSe": "Tusby",
     "eventInstructors": []
   },
   {
@@ -298,6 +325,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK",
+    "municipalityId": 270,
+    "municipalityNameFi": "Tampere",
+    "municipalityNameSe": "Tammerfors",
     "eventInstructors": []
   },
   {
@@ -327,6 +357,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK",
+    "municipalityId": 270,
+    "municipalityNameFi": "Tampere",
+    "municipalityNameSe": "Tammerfors",
     "eventInstructors": []
   },
   {
@@ -363,6 +396,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "leiri",
+    "municipalityId": 12,
+    "municipalityNameFi": "Espoo",
+    "municipalityNameSe": "Esbo",
     "eventInstructors": []
   },
   {
@@ -392,6 +428,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "Tuomarikoulutus",
+    "municipalityId": 12,
+    "municipalityNameFi": "Espoo",
+    "municipalityNameSe": "Esbo",
     "eventInstructors": []
   },
   {
@@ -444,6 +483,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiri",
+    "municipalityId": 255,
+    "municipalityNameFi": "Sotkamo",
+    "municipalityNameSe": "Sotkamo",
     "eventInstructors": []
   },
   {
@@ -496,6 +538,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiri",
+    "municipalityId": 255,
+    "municipalityNameFi": "Sotkamo",
+    "municipalityNameSe": "Sotkamo",
     "eventInstructors": []
   },
   {
@@ -525,6 +570,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "Tuomarikoulutus",
+    "municipalityId": 255,
+    "municipalityNameFi": "Sotkamo",
+    "municipalityNameSe": "Sotkamo",
     "eventInstructors": []
   },
   {
@@ -555,6 +603,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiri",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -593,6 +644,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiri",
+    "municipalityId": 12,
+    "municipalityNameFi": "Espoo",
+    "municipalityNameSe": "Esbo",
     "eventInstructors": []
   },
   {
@@ -622,6 +676,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK",
+    "municipalityId": 57,
+    "municipalityNameFi": "Joensuu",
+    "municipalityNameSe": "Joensuu",
     "eventInstructors": []
   },
   {
@@ -652,6 +709,9 @@
     ],
     "purpose": "SPORTS",
     "eventCategory": "Leiri",
+    "municipalityId": 115,
+    "municipalityNameFi": "Kuortane",
+    "municipalityNameSe": "Kuortane",
     "eventInstructors": []
   },
   {
@@ -688,6 +748,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "leiri",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -717,6 +780,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK JATKO",
+    "municipalityId": 278,
+    "municipalityNameFi": "Turku",
+    "municipalityNameSe": "Åbo",
     "eventInstructors": []
   },
   {
@@ -743,6 +809,9 @@
     "productDiscounts": [],
     "tags": [],
     "purpose": "SPORTS",
+    "municipalityId": 281,
+    "municipalityNameFi": "Tuusula",
+    "municipalityNameSe": "Tusby",
     "eventInstructors": []
   },
   {
@@ -786,6 +855,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "VOK1- valmentajakoulutus",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -822,6 +894,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "harrastetapahtuma",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -858,6 +933,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "Tuomarikoulutus",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -887,6 +965,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "Vilperi",
+    "municipalityId": 57,
+    "municipalityNameFi": "Joensuu",
+    "municipalityNameSe": "Joensuu",
     "eventInstructors": []
   },
   {
@@ -916,6 +997,9 @@
     "tags": [],
     "purpose": "EDUCATION",
     "eventCategory": "KNOK",
+    "municipalityId": 33,
+    "municipalityNameFi": "Helsinki",
+    "municipalityNameSe": "Helsingfors",
     "eventInstructors": []
   },
   {
@@ -944,6 +1028,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "Nepsy",
+    "municipalityId": 126,
+    "municipalityNameFi": "Lahti",
+    "municipalityNameSe": "Lahtis",
     "eventInstructors": []
   },
   {
@@ -957,8 +1044,8 @@
     "startDateTime": "2027-01-04T00:00:00.000Z",
     "endDateTime": "2027-01-06T00:00:00.000Z",
     "registrationStartDateTime": "2026-11-20T09:00:00.000Z",
-    "registrationEndDateTime": "2026-12-16T23:59:00.000Z",
-    "currentAttendeeCount": 22,
+    "registrationEndDateTime": "2027-01-06T23:59:00.000Z",
+    "currentAttendeeCount": 23,
     "maxAttendeeCount": 40,
     "locationAddress": "Nuuksiontie 82, 02820 Espoo, Suomi",
     "locationDescription": "Solvallan Urheiluopisto",
@@ -972,6 +1059,9 @@
     "tags": [],
     "purpose": "SPORTS",
     "eventCategory": "leiri",
+    "municipalityId": 12,
+    "municipalityNameFi": "Espoo",
+    "municipalityNameSe": "Esbo",
     "eventInstructors": []
   }
 ]
