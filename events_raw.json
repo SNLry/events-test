@@ -36,7 +36,8 @@
     "municipalityId": 12,
     "municipalityNameFi": "Espoo",
     "municipalityNameSe": "Esbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 229506,
@@ -68,7 +69,8 @@
     "municipalityId": 217,
     "municipalityNameFi": "Porvoo",
     "municipalityNameSe": "Borgå",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 234938,
@@ -99,7 +101,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 235472,
@@ -130,7 +133,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 235752,
@@ -161,7 +165,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 235390,
@@ -201,7 +206,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 236396,
@@ -234,7 +240,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 237311,
@@ -267,7 +274,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 234525,
@@ -296,7 +304,8 @@
     "municipalityId": 281,
     "municipalityNameFi": "Tuusula",
     "municipalityNameSe": "Tusby",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 234542,
@@ -328,7 +337,8 @@
     "municipalityId": 270,
     "municipalityNameFi": "Tampere",
     "municipalityNameSe": "Tammerfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 234674,
@@ -360,7 +370,8 @@
     "municipalityId": 270,
     "municipalityNameFi": "Tampere",
     "municipalityNameSe": "Tammerfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 238525,
@@ -399,7 +410,8 @@
     "municipalityId": 12,
     "municipalityNameFi": "Espoo",
     "municipalityNameSe": "Esbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 240412,
@@ -431,7 +443,8 @@
     "municipalityId": 12,
     "municipalityNameFi": "Espoo",
     "municipalityNameSe": "Esbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242781,
@@ -486,7 +499,8 @@
     "municipalityId": 255,
     "municipalityNameFi": "Sotkamo",
     "municipalityNameSe": "Sotkamo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242782,
@@ -541,7 +555,8 @@
     "municipalityId": 255,
     "municipalityNameFi": "Sotkamo",
     "municipalityNameSe": "Sotkamo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242722,
@@ -573,7 +588,8 @@
     "municipalityId": 255,
     "municipalityNameFi": "Sotkamo",
     "municipalityNameSe": "Sotkamo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242492,
@@ -606,7 +622,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 243588,
@@ -647,7 +664,8 @@
     "municipalityId": 12,
     "municipalityNameFi": "Espoo",
     "municipalityNameSe": "Esbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242333,
@@ -679,7 +697,8 @@
     "municipalityId": 57,
     "municipalityNameFi": "Joensuu",
     "municipalityNameSe": "Joensuu",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242295,
@@ -712,7 +731,8 @@
     "municipalityId": 115,
     "municipalityNameFi": "Kuortane",
     "municipalityNameSe": "Kuortane",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 238955,
@@ -751,7 +771,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242731,
@@ -783,7 +804,8 @@
     "municipalityId": 278,
     "municipalityNameFi": "Turku",
     "municipalityNameSe": "Åbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242338,
@@ -812,7 +834,8 @@
     "municipalityId": 281,
     "municipalityNameFi": "Tuusula",
     "municipalityNameSe": "Tusby",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 244629,
@@ -858,7 +881,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242346,
@@ -897,7 +921,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242785,
@@ -936,7 +961,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242336,
@@ -968,7 +994,8 @@
     "municipalityId": 57,
     "municipalityNameFi": "Joensuu",
     "municipalityNameSe": "Joensuu",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 242331,
@@ -1000,7 +1027,8 @@
     "municipalityId": 33,
     "municipalityNameFi": "Helsinki",
     "municipalityNameSe": "Helsingfors",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 243503,
@@ -1031,7 +1059,8 @@
     "municipalityId": 126,
     "municipalityNameFi": "Lahti",
     "municipalityNameSe": "Lahtis",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   },
   {
     "eventId": 253364,
@@ -1062,6 +1091,7 @@
     "municipalityId": 12,
     "municipalityNameFi": "Espoo",
     "municipalityNameSe": "Esbo",
-    "eventInstructors": []
+    "eventInstructors": [],
+    "merits": []
   }
 ]
